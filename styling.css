@@ -1,0 +1,138 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+header{
+    position: fixed;
+    top: 0;
+    left: 14%;
+    z-index: 100;
+    
+    width: 86%;
+}
+
+header p{
+    margin: 0;
+    padding: 25px;
+        
+    background-color: red;
+        
+    font-size: x-large;
+    text-align: center;
+}
+
+header nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    
+    background-color: black;
+}
+
+header nav button {
+    flex: 0 1 200px;
+    margin: 0;
+    padding: 15px 15px;
+    
+    background-color: blue;
+    border: 2px solid transparent;
+    cursor: pointer;
+    
+    color: white;
+    font-size: 18px;
+}
+
+#jumpMenu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 50;
+    
+    width: 14%;
+    height: 100vh;
+    padding-top: 20px;
+
+    background-color: gold;
+    text-align: center;
+}
+
+#jumpMenu h2 {
+    margin-bottom: 30px;
+}
+
+#jumpMenu a {
+    display: block;
+    margin-bottom: 10px;
+    padding: 5px 0;
+    
+    text-decoration: none;
+    color: black;
+}
+
+
+h1{
+    margin-left: 15%;
+    margin-top: 140px;
+    padding: 25px 0;
+
+    text-align: center;
+}
+
+#container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    width: 86%;
+    margin-left: 14%;
+    padding: 0 10px;
+    box-sizing: border-box;
+}
+
+article{
+    flex: 0 0 300px;
+    margin: 10px;
+    padding: 0 15px;
+
+    scroll-margin-top: 180px;
+}
+
+footer{
+    width: 60%;
+    margin-left: 27%;
+    margin-right: auto;
+    margin-bottom: 10%;
+    padding: 20px 0;
+    
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+p#thanks{
+    position: fixed;
+    bottom: 0px;
+    right: 0px;
+    z-index: 9999;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 300px;
+    min-height: 50px;
+    margin: 0;
+    padding: 10px;
+    
+    font-size: 25px;
+    color: black;
+    text-align: center;
+    background-color: lightblue;
+    border: 2px solid black;
+}
